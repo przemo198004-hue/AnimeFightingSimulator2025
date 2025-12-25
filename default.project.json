@@ -1,0 +1,93 @@
+{
+  "name": "AnimeFightingSimulator2025",
+  "tree": {
+    "$className": "DataModel",
+
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "leaderstats": {
+        "$path": "ServerScriptService/leaderstats.lua"
+      },
+      "combat_system": {
+        "$path": "ServerScriptService/combat_system.lua"
+      },
+      "transformation_system": {
+        "$path": "ServerScriptService/transformation_system.lua"
+      },
+      "training_system": {
+        "$path": "ServerScriptService/training_system.lua"
+      },
+      "pvp_arena_system": {
+        "$path": "ServerScriptService/pvp_arena_system.lua"
+      },
+      "monetization_system": {
+        "$path": "ServerScriptService/monetization_system.lua"
+      },
+      "data_store_system": {
+        "$path": "ServerScriptService/data_store_system.lua"
+      }
+    },
+
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "gui_system": {
+          "$path": "StarterPlayer/StarterPlayerScripts/gui_system.lua"
+        }
+      }
+    },
+
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "RemoteEvents": {
+        "$className": "Folder"
+      },
+      "Modules": {
+        "$className": "Folder"
+      }
+    },
+
+    "ServerStorage": {
+      "$className": "ServerStorage"
+    },
+
+    "Workspace": {
+      "$className": "Workspace",
+      "TrainingAreas": {
+        "$className": "Folder"
+      },
+      "Arenas": {
+        "$className": "Folder"
+      },
+      "Baseplate": {
+        "$className": "Part",
+        "$properties": {
+          "Size": [512, 1, 512],
+          "Position": [0, -0.5, 0],
+          "Anchored": true,
+          "Color": [0.388235, 0.372549, 0.384314],
+          "Material": "Grass"
+        }
+      },
+      "SpawnLocation": {
+        "$className": "SpawnLocation",
+        "$properties": {
+          "Size": [10, 1, 10],
+          "Position": [0, 0.5, 0],
+          "Anchored": true,
+          "Color": [0.639216, 0.635294, 0.647059]
+        }
+      }
+    },
+
+    "Lighting": {
+      "$className": "Lighting",
+      "$properties": {
+        "Brightness": 2,
+        "ClockTime": 14,
+        "GeographicLatitude": 45
+      }
+    }
+  }
+}
